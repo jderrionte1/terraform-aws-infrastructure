@@ -103,3 +103,8 @@ The EC2 instance was launched inside the Terraform-created public subnet.
 - Security Groups
 - Cloud Resource Management
 - Cost-Conscious Cloud Operations
+
+## Video Walkthrough
+
+Watch the full project walkthrough here:
+[Loom Demo Video](https://www.loom.com/share/9915b1ad91c2420ea2596aa4ec731dd9)
